@@ -2,8 +2,8 @@
   "greeting": "Hola",
   "hide_always": [],
   "pin_reset": "0",
-  "latest_code": 6,
-  "latest_name": "6.0",
-  "apk_url": "https://raw.githubusercontent.com/dispositivosmao-eng/Gabi_Launcher/main/GabiLauncher-v6.apk",
-  "apk_sha256": "5b71112b8a95f2e08e9f45e1be29a180c3b54a16856b0ebc842e95fb050094ec"
+  "latest_code": 7,
+  "latest_name": "7.0",
+  "apk_url": "https://raw.githubusercontent.com/dispositivosmao-eng/Gabi_Launcher/main/GabiLauncher-v7.apk",
+  "apk_sha256": "42b296ac71295a6475ae85ce8f0ed8ac14c1c9859865f02584bc13a7642a2d51"
 }
