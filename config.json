@@ -2,8 +2,28 @@
   "greeting": "Hola",
   "hide_always": [],
   "pin_reset": "0",
-  "latest_code": 8,
-  "latest_name": "8.0",
-  "apk_url": "https://raw.githubusercontent.com/dispositivosmao-eng/Gabi_Launcher/main/GabiLauncher-v8.apk",
-  "apk_sha256": "86702df36615f836bdda6c1fcf3eae20c35573deb1f1fdbcc6c8ff583abadbd2"
+  "latest_code": 9,
+  "latest_name": "9.0",
+  "apk_url": "https://raw.githubusercontent.com/dispositivosmao-eng/Gabi_Launcher/main/GabiLauncher-v9.apk",
+  "apk_sha256": "c0a8bb4da444276c0c05e741857f58122fdbebc0f411704b40f1616faec8a916",
+  "weather_city": "Boiro",
+  "weather_lat": 42.65,
+  "weather_lon": -8.88,
+  "weather_places": [
+    {
+      "name": "Boiro",
+      "lat": 42.64725,
+      "lon": -8.88459
+    },
+    {
+      "name": "Noia",
+      "lat": 42.78583,
+      "lon": -8.88734
+    },
+    {
+      "name": "Baión",
+      "lat": 42.56667,
+      "lon": -8.71667
+    }
+  ]
 }
