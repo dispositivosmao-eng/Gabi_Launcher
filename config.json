@@ -1,5 +1,9 @@
 {
   "greeting": "Hola",
   "hide_always": [],
-  "pin_reset": "0"
+  "pin_reset": "0",
+  "latest_code": 3,
+  "latest_name": "3.0",
+  "apk_url": "https://raw.githubusercontent.com/dispositivosmao-eng/Gabi_Launcher/main/GabiLauncher-v3.apk",
+  "apk_sha256": "e2c98c58e5eb2f17376bd4e479d6d98c242dfba89cf3a26539eff4ebaaef3c89"
 }
